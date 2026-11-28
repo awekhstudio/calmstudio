@@ -2,6 +2,8 @@
 
 > A calm and minimal one-page HTML studio & freelance practice template for small design and engineering teams.
 
+![CalmStudio cover](preview/calmstudio-cover.png)
+
 [Live Demo](https://awekhstudio.github.io/calmstudio/) · [Repository](https://github.com/awekhstudio/calmstudio)
 
 ## Overview
@@ -17,6 +19,12 @@ The included demo portrays **Atelier Karsa**, a fictional product design and fro
 - Interactive engagement scope estimator and formatted project brief clipboard builder
 - Active section navigation, mobile menu with Escape handling, and A4 `@media print` stylesheet
 - Zero frameworks, external fonts, or build process
+
+## Preview
+
+| Desktop | Mobile |
+| --- | --- |
+| ![CalmStudio desktop preview](preview/calmstudio-desktop.png) | ![CalmStudio mobile preview](preview/calmstudio-mobile.png) |
 
 ## Getting Started
 
